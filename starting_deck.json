@@ -1,0 +1,23 @@
+[
+    {
+        "name": "lil guy",
+        "description": "",
+        "red": 1,
+        "blue": 2,
+        "yellow": 3
+    },
+    {
+        "name": "big guy",
+        "description": "",
+        "red": 14,
+        "blue": -5,
+        "yellow": 246
+    },
+    {
+        "name": "bland guy",
+        "description": "",
+        "red": 0,
+        "blue": 0,
+        "yellow": 0
+    }    
+]
